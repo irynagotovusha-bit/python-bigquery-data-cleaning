@@ -1,0 +1,36 @@
+id,name,brewery_type,address_1,city,postal_code,country,longitude,latitude,phone,website_url,state,street
+1,(405) Brewing Co,micro,1716 Topeka St,Norman,73069-8224,United States,-97.468182,35.257389,4058160490,http://www.405brewing.com,Oklahoma,1716 Topeka St
+2,1 of Us Brewing Company,micro,8100 Washington Ave,Mount Pleasant,53406-3920,United States,-87.883364,42.720108,2624847553,https://www.1ofusbrewing.com,Wisconsin,8100 Washington Ave
+3,10 Barrel Brewing Co,large,62970 18th St,Bend,97701-9847,United States,-121.281706,44.086835,5415851007,http://www.10barrel.com,Oregon,62970 18th St
+4,10 Barrel Brewing Co,large,1411 NW Flanders St,Portland,97209-2620,United States,-122.685506,45.525979,5032241700,http://www.10barrel.com,Oregon,1411 NW Flanders St
+5,10 Barrel Brewing Co,large,1501 E St,San Diego,92101-6618,United States,-117.129593,32.714813,6195782311,http://10barrel.com,California,1501 E St
+6,10 Barrel Brewing Co - Boise,large,826 W Bannock St,Boise,83702-5857,United States,-116.202929,43.618516,2083445870,http://www.10barrel.com,Idaho,826 W Bannock St
+7,10 Torr Distilling and Brewing,micro,490 Mill St,Reno,89502,United States,-119.773201,39.517170,7755307014,http://www.10torr.com,Nevada,490 Mill St
+8,101 North Brewing Company,closed,1304 Scott St Ste D,Petaluma,94954-7100,United States,-122.665055,38.270294,7077534934,http://www.101northbeer.com,California,1304 Scott St Ste D
+9,105 West Brewing Co,micro,1043 Park St,Castle Rock,80109-1585,United States,-104.866721,39.382695,3033257321,http://www.105westbrewing.com,Colorado,1043 Park St
+10,10K Brewing,micro,2005 2nd Ave,Anoka,55303-2243,United States,-93.389526,45.198120,7633924753,http://10KBrew.com,Minnesota,2005 2nd Ave
+11,10th District Brewing Company,micro,491 Washington St,Abington,02351-2419,United States,-70.945941,42.105918,7813071554,http://www.10thdistrictbrewing.com,Massachusetts,491 Washington St
+12,11 Below Brewing Company,micro,6820 Bourgeois Rd,Houston,77066-3107,United States,-95.518659,29.951546,2814442337,http://www.11belowbrewing.com,Texas,6820 Bourgeois Rd
+13,1188 Brewing Co,brewpub,141 E Main St,John Day,97845-1210,United States,-118.921875,44.414656,5415751188,http://www.1188brewing.com,Oregon,141 E Main St
+14,122 West Brewing Co,closed,2416 Meridian St,Bellingham,98225-2405,United States,-122.485982,48.762171,3603063285,https://www.122westbrew.com/,Washington,2416 Meridian St
+15,12Degree Brewing,brewpub,820 Main St,Louisville,80027-1865,United States,-105.131983,39.978244,3035791004,http://www.12degree.com,Colorado,820 Main St
+16,13 Below Brewery,micro,7391 Forbes Rd,Cincinnati,45233-1013,United States,-84.706348,39.126398,5139750613,http://www.13belowbrewery.com,Ohio,7391 Forbes Rd
+17,13 Virtues Brewing Co,brewpub,6410 SE Milwaukie Ave,Portland,97202-5518,United States,-122.648753,45.476254,5032393831,http://www.13virtuesbrewing.com,Oregon,6410 SE Milwaukie Ave
+18,14 Cannons Brewing Company,micro,31125 Via Colinas Ste 907,Westlake Village,91362-3974,United States,-118.802397,34.153340,8186996165,http://14cannons.com,California,31125 Via Colinas Ste 907
+19,14er Brewing Company,proprietor,2801 Walnut St,Denver,80205-2235,United States,-104.983964,39.761411,7207731437,http://www.14erBrewing.com,Colorado,2801 Walnut St
+20,16 Lots Brewing,brewpub,753 Reading Rd,Mason,45040-1303,United States,-84.318380,39.354597,5134863672,http://www.16lots.com,Ohio,753 Reading Rd
+21,16 Mile Brewing Co,micro,413 S Bedford St,Georgetown,19947-1849,United States,-75.378164,38.678894,3022538816,http://www.16milebrewery.com,Delaware,413 S Bedford St
+22,16 Stone Brewpub,brewpub,9542 Main St,Holland Patent,13354,United States,-75.256519,43.242112,3158658500,http://www.16stonebrewpub.com,New York,9542 Main St
+23,1717 Brewing Co,micro,322 E Court Ave,Des Moines,50309-2015,United States,-93.612035,41.587227,5152437868,http://1717brewing.com,Iowa,322 E Court Ave
+24,1718 Ocracoke Brewing,brewpub,1129 Irvin Garrish Hwy,Ocracoke,27960,United States,-75.971761,35.107154,2529282337,http://www.ocracokebrewing.com,North Carolina,1129 Irvin Garrish Hwy
+25,180 and Tapped,micro,2010 A State Ave,Coraopolis,15108,United States,-80.150204,40.509850,4127375273,http://www.180andtapped.com,Pennsylvania,2010 A State Ave
+26,1840 Brewing Company,micro,342 E Ward St,Milwaukee,53207-1348,United States,-87.906069,43.004362,4142364056,http://www.1840brewing.com,Wisconsin,342 E Ward St
+27,1905 Brewing Company,micro,1301 S Chestnut St,Assumption,62510-8504,United States,-89.050364,39.517256,2172549374,http://1905BrewingCompany.com,Illinois,1301 S Chestnut St
+28,1912 Brewing,micro,2045 N Forbes Blvd Ste 105,Tucson,85745-1444,United States,-110.992750,32.246737,5202564851,http://www.1912brewing.com,Arizona,2045 N Forbes Blvd Ste 105
+29,Sunny Hill Brewing,micro,101 Maple St,Austin,78701,United States,-97.743100,30.267200,5125550101,http://www.sunnyhillbrew.com,Texas,101 Maple St
+30,Riverbend Brewery,brewpub,202 Oak Ave,Portland,97205,United States,-122.676500,45.523100,5035550202,http://www.riverbendbrew.com,Oregon,202 Oak Ave
+31,Granite Peak Brewing,regional,303 Pine Ln,Denver,80203,United States,-104.990300,39.739200,3035550303,http://www.granitepeakbrew.com,Colorado,303 Pine Ln
+32,Lakeside Alehouse,micro,404 Birch Rd,Chicago,60601,United States,-87.629800,41.878100,3125550404,http://www.lakesidealhouse.com,Illinois,404 Birch Rd
+33,Copper Trail Brewing,brewpub,505 Cedar St,Seattle,98101,United States,-122.332100,47.606200,2065550505,http://www.coppertrailbrew.com,Washington,505 Cedar St
+34,Maplewood Brewery,micro,606 Elm St,Boston,02108,United States,-71.058900,42.360100,6175550606,http://www.maplewoodbrew.com,Massachusetts,606 Elm St
+35,Highland Hops,regional,707 Spruce Ave,Charlotte,28202,United States,-80.843100,35.227100,7045550707,http://www.highlandhops.com,North Carolina,707 Spruce Ave
